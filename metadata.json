@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Restaurant Website",
+  "description": "An ultra-premium, dark-themed website for a Michelin-starred restaurant, featuring online table reservations, sensory tasting menu builder, fine dining gallery, and culinary story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
